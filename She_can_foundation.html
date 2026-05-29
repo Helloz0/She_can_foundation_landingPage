@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Can Foundation</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      overflow-x:hidden;
+    }
+
+    /* FULL SCREEN SECTIONS */
+    .hero{ 
+        
+      /* height:100vh;
+      width:100%;
+      position:relative;
+
+      display:flex;
+      align-items:center;  */
+
+      
+      height:100vh;
+      width:100%;
+      position:relative;
+
+      display:flex;
+      justify-content:flex-end;
+      align-items:center;
+      padding-right:80px;
+
+      background-size:cover;
+      background-position:center;
+      background-repeat:no-repeat;
+
+    }
+
+    /* DARK OVERLAY */
+    .hero::before{
+      content:"";
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.4);
+    }
+
+    /* TEXT OVER IMAGE */
+    .content{
+      position:relative;
+      z-index:2;
+      color:white;
+      max-width:500px;
+      text-align:right;
+    }
+
+    .content h1{
+      font-family: 'Courier New', Courier, monospace;
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .content p{
+      font-size:20px;
+      line-height:1.6;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 28px;
+      background:gold;
+      color:black;
+      text-decoration:none;
+      border-radius:8px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:plum;
+      transform:scale(1.05);
+    }
+
+    header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:35px 50px;
+
+    background:rgb(18, 2, 0);
+}
+
+header h2{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  color:orange;
+  font-size:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-weight:bold;
+    transition:0.5s;
+}
+  nav a:hover{
+    color:orange;
+}
+
+    footer{
+      background:black;
+      color:white;
+      text-align:center;
+      padding:25px;
+    }
+      .footer-contact{
+    font-family:'Courier New', Courier, monospace;
+    text-align:left;
+    color:wheat;
+    margin-bottom:15px;
+    padding-left: 20px;
+      }
+
+      .footer-copy{
+     text-align:center;
+      }
+    
+
+  </style>
+</head>
+<body>
+  <header>
+    <h2>She Can Foundation</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- FIRST IMAGE SECTION -->
+  <section class="hero"
+    style="background-image:url('imaage3.jpg');">
+
+    <div class="content">
+      <h1> Empowering Women
+        Transforming Futures
+    </h1>
+
+    <p>
+       Every contribution helps create opportunities, 
+       education, and independence for women.
+    </p>
+
+      <a href="#" class="btn">Donate now</a>
+    </div>
+
+  </section>
+
+
+  <!-- SECOND IMAGE SECTION -->
+  <section class="hero"
+    style="background-image:url('child.jpg');">
+
+    <div class="content">
+      <h1>About Us</h1>
+
+      <!-- <p>
+        We are She Can Foundation, a non-governmental organization registered under the Indian Society Act, 1860, dedicated to empowering women and creating a more equitable society. We provide support, resources, and training to women in communities across the globe, working closely with local organizations, governments, and communities to ensure that our programs are effective and sustainable. Through advocacy campaigns and initiatives, we raise awareness of women's issues. We rely on the support of individuals, corporations, and other organizations to achieve our vision. We believe that by working together, we can revolutionize society and create a better world for all.
+      </p> -->
+
+       <p>
+We are a non-governmental organization dedicated to empowering women and creating a more equitable society.
+</p>
+
+<p>
+We provide support, resources, and training through community programs and partnerships.
+</p>
+
+<p>
+Together, we can create opportunities and build a brighter future.
+</p>
+
+      <a href="#" class="btn">Learn More</a>
+    </div>
+
+  </section>
+
+
+  <footer>
+    <div class="footer-contact"> 
+      <p> contact us </p>
+      <p> email: xyz@gmail.com</p>
+    </div>
+   <div class="footer-copy">
+    <p>© She Can Foundation 2026 | All Rights Reserved</p>
+    </div>
+  </footer>
+
+</body>
+</html>
